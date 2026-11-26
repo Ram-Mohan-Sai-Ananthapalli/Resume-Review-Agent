@@ -1,63 +1,92 @@
-# AI ATS Resume Analyser using n8n
+# 📄 Resume Review Agent – AI-Powered ATS Resume Analyzer
 
-## Overview
-This project is an AI-powered ATS Resume Analyser built using n8n automation workflows and OpenRouter AI models.
+An AI-powered Resume Review Agent built using **n8n workflow automation, OpenRouter API, and Gmail integration**. The application automates resume analysis by accepting PDF uploads, extracting resume content, evaluating ATS compatibility, and delivering personalized feedback through email.
 
-The workflow automates:
-- Resume upload
-- PDF parsing
-- ATS analysis
-- Resume scoring
-- Gmail report delivery
+## 🚀 Project Overview
 
----
+The Resume Review Agent simplifies the resume evaluation process through an automated AI workflow. Users upload their resumes in PDF format, and the system processes the document, analyzes its content using an AI model, and sends the generated ATS review report directly to their email.
 
-## Workflow
+## ✨ Key Features
 
+- **Resume Upload:** Accept PDF resumes through an upload form.
+- **PDF Resume Parsing:** Extract text and information from PDF documents.
+- **AI-Based ATS Analysis:** Analyze resume content using an AI-powered agent.
+- **Resume Evaluation:** Evaluate resume quality and ATS compatibility.
+- **Improvement Suggestions:** Generate recommendations to improve resume content and keyword optimization.
+- **Automated Email Reports:** Send resume analysis results through Gmail.
+- **Workflow Automation:** Automate the entire process using n8n.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Supporting programming and processing |
+| n8n | Workflow automation |
+| OpenRouter API | AI model integration |
+| PDF Parser | Resume text extraction |
+| Gmail API/Integration | Email report delivery |
+| APIs | Connecting workflow components |
+
+## 🏗️ Workflow Architecture
+
+The project follows this automated workflow:
+
+```text
 Resume Upload Form
-→ PDF Resume Parser
-→ AI ATS Analyser
-→ Gmail ATS Report Sender
+        |
+        v
+PDF Resume Parser
+        |
+        v
+AI ATS Analyzer
+        |
+        |---- OpenRouter Chat Model
+        |
+        v
+Gmail ATS Report Sender
+        |
+        v
+Email with ATS Analysis
+```
 
----
+## 📸 n8n Workflow Screenshot
 
-## Features
+The following screenshot shows the complete automation workflow.
 
-- ATS Resume Scoring
-- AI-Based Resume Analysis
-- Skill Gap Detection
-- Automated Gmail Reports
-- PDF Resume Parsing
-- Workflow Automation
+![Resume Review Agent n8n Workflow](screenshots/resume-review-workflow.png)
 
----
+## 🔄 How It Works
 
-## Technologies Used
+1. Resume Upload:** The user uploads their resume through the n8n form.
+2. **PDF Parsing:** The PDF Resume Parser extracts the resume content.
+3. **AI Analysis:** The AI ATS Analyzer processes the extracted information.
+4. **AI Model Integration:** OpenRouter Chat Model provides AI-powered resume evaluation.
+5. **Feedback Generation:** The agent generates ATS analysis and resume improvement suggestions.
+6. **Email Delivery:** The Gmail integration sends the final ATS report to the user.
 
-- n8n
-- OpenRouter API
-- Gmail API
-- PDF Parsing
-- AI Automation
+## 🎯 Project Benefits
 
----
+- Automates manual resume evaluation.
+- Saves time in reviewing resumes.
+- Identifies potential resume improvement areas.
+- Helps optimize resume keywords.
+- Provides automated feedback through email.
+- Demonstrates practical AI agent and workflow automation implementation.
 
-## Screenshot
+## 🔮 Future Enhancements
 
-<img width="2516" height="926" alt="image" src="https://github.com/user-attachments/assets/8979235d-a21d-4500-a5b8-a5736852ee85" />
+- Job Description and Resume Matching.
+- Detailed Skill Gap Analysis.
+- Section-Wise Resume Scoring.
+- Resume Comparison for Multiple Job Roles.
+- Downloadable PDF Analysis Reports.
+- Integration with Job Application Platforms.
+
+## 👨‍💻 Author
+
+**Ram Mohan Sai**
 
 
----
 
-## How to Run
 
-1. Import workflow.json into n8n
-2. Configure OpenRouter API
-3. Configure Gmail credentials
-4. Run workflow
-
----
-
-## Author
-
-A. Ram Mohan Sai
+⭐ If you find this project useful, consider giving the repository a star!
